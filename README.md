@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m a third year CS student specialising in Data Science at Cal State Monterey Bay<br>🎯 I’m focusing on Data Analytics<br>🤝 I’m looking for help with Data Engineering<br>🌱 I’m currently learning automation<br>💬 Ask me about my projects<br>⚡ Fun fact Built for endurance, better at 5 km open-water swimming than 50m sprints
+🔭 I’m a Senior year CS student specialising in Data Science at Cal State Monterey Bay<br>🎯 I’m focusing on AI Engineering <br>🤝 I’m looking for help with Data Engineering<br>🌱 I’m currently learning automation and AI architecture <br>💬 Ask me about my projects<br>⚡ Fun fact Built for endurance, better at 5 km open-water swimming than 50m sprints
 
 
 ## 🌐 Socials:
